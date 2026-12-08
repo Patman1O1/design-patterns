@@ -4,7 +4,7 @@
 
 > Allow an object to alter its behavior when its internal state changes. The object will appear to change its class.
 
-Source: [`designpatterns.behavioral.state`](../../../src/main/java/designpatterns/behavioral/state)
+Source: [`design_patterns`](../../../src/main/java/design_patterns/behavioral/state)
 
 ```mermaid
 classDiagram

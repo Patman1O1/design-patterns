@@ -4,7 +4,7 @@
 
 > Define a one-to-many dependency between objects so that when one object changes state, all its dependents are notified and updated automatically.
 
-Source: [`designpatterns.behavioral.observer`](../../../src/main/java/designpatterns/behavioral/observer)
+Source: [`design_patterns`](../../../src/main/java/design_patterns/behavioral/observer)
 
 ```mermaid
 classDiagram

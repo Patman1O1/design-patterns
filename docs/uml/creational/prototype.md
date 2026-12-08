@@ -4,7 +4,7 @@
 
 > Specify the kinds of objects to create using a prototypical instance, and create new objects by copying this prototype.
 
-Source: [`designpatterns.creational.prototype`](../../../src/main/java/designpatterns/creational/prototype)
+Source: [`design_patterns`](../../../src/main/java/design_patterns/creational/prototype)
 
 ```mermaid
 classDiagram

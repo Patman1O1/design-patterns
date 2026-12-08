@@ -4,7 +4,7 @@
 
 > Attach additional responsibilities to an object dynamically. Decorators provide a flexible alternative to subclassing for extending functionality.
 
-Source: [`designpatterns.structural.decorator`](../../../src/main/java/designpatterns/structural/decorator)
+Source: [`design_patterns`](../../../src/main/java/design_patterns/structural/decorator)
 
 ```mermaid
 classDiagram

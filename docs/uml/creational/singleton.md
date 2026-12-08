@@ -4,7 +4,7 @@
 
 > Ensure a class only has one instance, and provide a global point of access to it.
 
-Source: [`designpatterns.creational.singleton`](../../../src/main/java/designpatterns/creational/singleton)
+Source: [`design_patterns`](../../../src/main/java/design_patterns/creational/singleton)
 
 ```mermaid
 classDiagram

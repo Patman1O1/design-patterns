@@ -4,7 +4,7 @@
 
 > Define an interface for creating an object, but let subclasses decide which class to instantiate. Factory Method lets a class defer instantiation to subclasses.
 
-Source: [`designpatterns.creational.factorymethod`](../../../src/main/java/designpatterns/creational/factorymethod)
+Source: [`design_patterns`](../../../src/main/java/design_patterns/creational/factory_method)
 
 ```mermaid
 classDiagram

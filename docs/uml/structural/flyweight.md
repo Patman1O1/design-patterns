@@ -4,7 +4,7 @@
 
 > Use sharing to support large numbers of fine-grained objects efficiently.
 
-Source: [`designpatterns.structural.flyweight`](../../../src/main/java/designpatterns/structural/flyweight)
+Source: [`design_patterns`](../../../src/main/java/design_patterns/structural/fly_weight)
 
 ```mermaid
 classDiagram

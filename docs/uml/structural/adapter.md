@@ -4,7 +4,7 @@
 
 > Convert the interface of a class into another interface clients expect. Adapter lets classes work together that couldn't otherwise because of incompatible interfaces.
 
-Source: [`designpatterns.structural.adapter`](../../../src/main/java/designpatterns/structural/adapter)
+Source: [`design_patterns`](../../../src/main/java/design_patterns/structural/adapter)
 
 ```mermaid
 classDiagram

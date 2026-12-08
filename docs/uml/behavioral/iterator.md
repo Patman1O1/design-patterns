@@ -4,7 +4,7 @@
 
 > Provide a way to access the elements of an aggregate object sequentially without exposing its underlying representation.
 
-Source: [`designpatterns.behavioral.iterator`](../../../src/main/java/designpatterns/behavioral/iterator)
+Source: [`design_patterns`](../../../src/main/java/design_patterns/behavioral/iterator)
 
 ```mermaid
 classDiagram

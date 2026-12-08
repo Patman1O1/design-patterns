@@ -4,7 +4,7 @@
 
 > Separate the construction of a complex object from its representation so that the same construction process can create different representations.
 
-Source: [`designpatterns.creational.builder`](../../../src/main/java/designpatterns/creational/builder)
+Source: [`design_patterns`](../../../src/main/java/design_patterns/creational/builder)
 
 ```mermaid
 classDiagram

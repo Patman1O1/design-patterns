@@ -4,7 +4,7 @@
 
 > Provide a unified interface to a set of interfaces in a subsystem. Facade defines a higher-level interface that makes the subsystem easier to use.
 
-Source: [`designpatterns.structural.facade`](../../../src/main/java/designpatterns/structural/facade)
+Source: [`design_patterns`](../../../src/main/java/design_patterns/structural/facade)
 
 ```mermaid
 classDiagram

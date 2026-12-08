@@ -4,7 +4,7 @@
 
 > Given a language, define a representation for its grammar along with an interpreter that uses the representation to interpret sentences in the language.
 
-Source: [`designpatterns.behavioral.interpreter`](../../../src/main/java/designpatterns/behavioral/interpreter)
+Source: [`design_patterns`](../../../src/main/java/design_patterns/behavioral/interpreter)
 
 ```mermaid
 classDiagram

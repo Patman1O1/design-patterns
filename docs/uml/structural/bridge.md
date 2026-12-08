@@ -4,7 +4,7 @@
 
 > Decouple an abstraction from its implementation so that the two can vary independently.
 
-Source: [`designpatterns.structural.bridge`](../../../src/main/java/designpatterns/structural/bridge)
+Source: [`design_patterns`](../../../src/main/java/design_patterns/structural/bridge)
 
 ```mermaid
 classDiagram

@@ -4,7 +4,7 @@
 
 > Encapsulate a request as an object, thereby letting you parameterize clients with different requests, queue or log requests, and support undoable operations.
 
-Source: [`designpatterns.behavioral.command`](../../../src/main/java/designpatterns/behavioral/command)
+Source: [`design_patterns`](../../../src/main/java/design_patterns/behavioral/command)
 
 ```mermaid
 classDiagram

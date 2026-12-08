@@ -4,7 +4,7 @@
 
 > Compose objects into tree structures to represent part-whole hierarchies. Composite lets clients treat individual objects and compositions of objects uniformly.
 
-Source: [`designpatterns.structural.composite`](../../../src/main/java/designpatterns/structural/composite)
+Source: [`design_patterns`](../../../src/main/java/design_patterns/structural/composite)
 
 ```mermaid
 classDiagram

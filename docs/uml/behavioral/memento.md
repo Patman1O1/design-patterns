@@ -4,7 +4,7 @@
 
 > Without violating encapsulation, capture and externalize an object's internal state so that the object can be restored to this state later.
 
-Source: [`designpatterns.behavioral.memento`](../../../src/main/java/designpatterns/behavioral/memento)
+Source: [`design_patterns`](../../../src/main/java/design_patterns/behavioral/memento)
 
 ```mermaid
 classDiagram

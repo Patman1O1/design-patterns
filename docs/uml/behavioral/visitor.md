@@ -4,7 +4,7 @@
 
 > Represent an operation to be performed on the elements of an object structure. Visitor lets you define a new operation without changing the classes of the elements on which it operates.
 
-Source: [`designpatterns.behavioral.visitor`](../../../src/main/java/designpatterns/behavioral/visitor)
+Source: [`design_patterns`](../../../src/main/java/design_patterns/behavioral/visitor)
 
 ```mermaid
 classDiagram

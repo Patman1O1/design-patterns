@@ -4,7 +4,7 @@
 
 > Provide a surrogate or placeholder for another object to control access to it.
 
-Source: [`designpatterns.structural.proxy`](../../../src/main/java/designpatterns/structural/proxy)
+Source: [`design_patterns`](../../../src/main/java/design_patterns/structural/proxy)
 
 ```mermaid
 classDiagram

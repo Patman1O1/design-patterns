@@ -4,7 +4,7 @@
 
 > Provide an interface for creating families of related or dependent objects without specifying their concrete classes.
 
-Source: [`designpatterns.creational.abstractfactory`](../../../src/main/java/designpatterns/creational/abstractfactory)
+Source: [`design_patterns`](../../../src/main/java/design_patterns/creational/abstract_factory)
 
 ```mermaid
 classDiagram
